@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "cfd.jlgroup.twa",
+        "sha256_cert_fingerprints": ["41:7A:B4:B6:A8:20:E6:36:BC:98:84:89:BA:DF:EF:0D:5F:AF:DC:61:58:9D:32:4D:6A:ED:D8:97:70:6E:8A:94"]
+      }
+    }]
